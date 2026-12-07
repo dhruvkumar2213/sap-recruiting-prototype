@@ -1,0 +1,6 @@
+{
+  "name": "SuccessFactors Recruiting Prototype",
+  "description": "Enterprise HR recruiting module prototype modeled on SAP SuccessFactors with synthetic data, pipeline management, interview scheduling, offer generation, and live recruiting reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
